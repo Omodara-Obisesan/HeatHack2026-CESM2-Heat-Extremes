@@ -1,5 +1,7 @@
 # HeatHack2026: Statistical Modeling of Heat Extremes Using the CESM2 Large Ensemble
 
+![GEV Summary](figures/GEV_summary_maps.png)
+
 ## Overview
 
 This repository contains the analysis developed during **HeatHack 2026** at the **National Center for Atmospheric Research (NCAR)**.

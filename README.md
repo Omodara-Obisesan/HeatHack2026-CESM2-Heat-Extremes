@@ -1,12 +1,14 @@
-# HeatHack2026: Statistical Modeling of Heat Extremes Using CESM2 Large Ensemble
+# HeatHack2026: Statistical Modeling of Heat Extremes Using the CESM2 Large Ensemble
 
 ## Overview
 
-This repository contains the analysis developed during **HeatHack 2026** at the National Center for Atmospheric Research (NCAR).
+This repository contains the analysis developed during **HeatHack 2026** at the **National Center for Atmospheric Research (NCAR)**.
 
-The project investigates the question:
+The project investigates how extreme heat has evolved across the U.S. Southwest using the **CESM2 Large Ensemble (100 ensemble members)** and **Generalized Extreme Value (GEV)** models. The goal is to quantify changes in the intensity, variability, and frequency of rare heat events.
 
-**Is the 100-year heat extreme getting more extreme?** using the CESM2 Large Ensemble (100 ensemble members) and Generalized Extreme Value (GEV) models.
+## Research Question
+
+> **Is the 100-year heat extreme getting more extreme?**
 
 ## Study Region
 
@@ -47,6 +49,13 @@ CESM2_Heat_Extremes_GEV.ipynb
 figures/
 README.md
 
+## Key Findings
+
+- The GEV location parameter (μ) generally increased across the study region, indicating that annual temperature extremes have become hotter.
+- The estimated 100-year return level increased over much of the Southwest, suggesting increasingly severe rare heat events.
+- Ridge plots show a rightward shift in the distribution of annual maximum temperatures between the early and late analysis periods.
+- Stationary GEV analyses reveal both substantial interannual variability and long-term changes in extreme temperature characteristics.
+
 ## Example Results
 
 ### Nonstationary GEV Trends
@@ -66,6 +75,10 @@ README.md
 ### Stationary GEV Analysis
 
 ![Stationary GEV](figures/Stationary_GEV_AllVariables_at_HighestMuGridCell.png)
+
+## Acknowledgements
+
+This work was developed during **HeatHack 2026** at the **National Center for Atmospheric Research (NCAR)**. I sincerely thank **Professor Karen McKinnon**, the organizers, mentors, and fellow participants for creating an engaging and collaborative learning experience.
 
 ## Author
 
